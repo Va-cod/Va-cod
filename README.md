@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hello World 🌍
+My name is Valentina Atencio. Currently, I'm  a student at IUB university, I study mecatronit engineer and I'm a coder in Riwi. I like to learn about electronics, robotics, programming and Data Analist.
 
-<!--
-**Va-cod/Va-cod** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### My languajes (Level Junior):
+- 🐍 Python 
+- ♨️ Java
+- 🟨 Java.script
+- </> Html
+- 🟣 Css
 
-Here are some ideas to get you started:
+### My tools:
+- 📊 Excel
+- 🌐 GitHub
+- 👾 Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### I would like to learn about: 
+- Machine learnig
+- Artificial vision
+- Aaerodynamics of F1 cars
+
+
